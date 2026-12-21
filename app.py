@@ -14,7 +14,7 @@ class IrisInput(BaseModel):
   sepal_width:float=Field(gt=0)
   petal_length:float=Field(gt=0)
   petal_width:float=Field(gt=0)
-  flower_names=["Setosa", "Versicolor", "Virginica"]
+flower_names=["Setosa", "Versicolor", "Virginica"]
 
 #Prediction endpoint
 @app.post("/predict")
